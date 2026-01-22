@@ -46,7 +46,7 @@ fun CounterRow(modifier: Modifier = Modifier) {
     ) {
 
         CounterItem(
-            label = "LOW",
+            label = "LOW button",
             count = low,
             onClick = { low++ }
         )
